@@ -77,3 +77,4 @@ all of the other classes use this single instance of server in order to get info
 a game window foe example:
 
 ![game](https://user-images.githubusercontent.com/57194044/72615895-6399c980-393e-11ea-906b-66fb6ad74c07.jpg)
+![ללא שם](https://user-images.githubusercontent.com/57194044/72616158-f9355900-393e-11ea-89b7-5995426a5860.jpg)
