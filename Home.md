@@ -74,3 +74,6 @@ in this class there are many "getter" methods since we chose to work with the ac
 all of the other classes use this single instance of server in order to get information about the game. 
    
  
+a game window foe example:
+
+![game](https://user-images.githubusercontent.com/57194044/72615895-6399c980-393e-11ea-906b-66fb6ad74c07.jpg)
