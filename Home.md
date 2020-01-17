@@ -77,3 +77,7 @@ all of the other classes use this single instance of server in order to get info
 a game window for example:
 
 ![ללא שם](https://user-images.githubusercontent.com/57194044/72616158-f9355900-393e-11ea-89b7-5995426a5860.jpg)
+
+a kml window for example:
+
+![kml](https://user-images.githubusercontent.com/57194044/72617437-9a251380-3941-11ea-8b63-834bf0734625.jpg)
