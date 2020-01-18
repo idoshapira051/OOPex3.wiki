@@ -13,6 +13,9 @@ The game itself has two ways of playing
 * Automatic management means that our algorithm is responsible of locating the robots and 
 move them toward the fruits in order to achieve as many fruits as possible 
   
+Maximum grades table:
+![table](https://user-images.githubusercontent.com/57194044/72668093-c1f0a600-3a2b-11ea-875c-ed64c28d3fcb.jpg)
+
 ## Our classes 
   
  ### data structures-  
