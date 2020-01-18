@@ -80,4 +80,4 @@ a game window for example:
 
 a kml window for example:
 
-![kml](https://user-images.githubusercontent.com/57194044/72617437-9a251380-3941-11ea-8b63-834bf0734625.jpg)
+![kml](https://user-images.githubusercontent.com/57194044/72667269-9ae1a680-3a22-11ea-9c19-16c929f035cf.jpg)
