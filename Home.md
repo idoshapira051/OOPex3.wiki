@@ -1,4 +1,4 @@
-# the maze of waze ex #3 
+# the maze of waze ex #3+4 
   
 Our project represents a game. 
   
@@ -13,6 +13,16 @@ The game itself has two ways of playing
 * Automatic management means that our algorithm is responsible of locating the robots and 
 move them toward the fruits in order to achieve as many fruits as possible 
   
+#ex.4 extends ex 3.
+main deifferances between ex 3 and ex 4 
+
+* within ex 4 every time someone plays the game the program sends the player resoults to a DataBase.
+
+* in ex 4 there are mendetory parameter the player needs to pass before playing next stage.
+mendetory resoult are spesific for each level and contains number of points we have to get and number of moves we must'nt cross.
+
+* in ex 4 in order to play a stage the player has to pass all the previos stages according to the menedory resoults
+
 
 ## Our classes 
   
